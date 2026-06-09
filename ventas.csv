@@ -1,0 +1,122 @@
+fecha,producto,categoria,cantidad,precio_unitario,vendedor,ciudad
+2023-01-05,Televisor 43",Electrodomésticos,2,890000,Carlos Ruiz,Bogotá
+2023-01-08,Nevera 280L,Electrodomésticos,1,1350000,María López,Medellín
+2023-01-12,Audífonos Bluetooth,Tecnología,5,85000,Carlos Ruiz,Bogotá
+2023-01-15,Licuadora 600W,Electrodomésticos,3,120000,Pedro Castillo,Cali
+2023-01-20,Celular Samsung A14,Tecnología,4,650000,María López,Medellín
+2023-01-25,Silla Gamer,Muebles,2,380000,Pedro Castillo,Cali
+2023-01-28,Teclado Mecánico,Tecnología,3,180000,Carlos Ruiz,Bogotá
+2023-02-03,Microondas 20L,Electrodomésticos,2,280000,María López,Medellín
+2023-02-07,Monitor 24",Tecnología,3,520000,Carlos Ruiz,Bogotá
+2023-02-11,Cafetera Express,Electrodomésticos,4,195000,Pedro Castillo,Cali
+2023-02-14,Celular iPhone 13,Tecnología,2,2800000,María López,Medellín
+2023-02-18,Escritorio Oficina,Muebles,1,450000,Carlos Ruiz,Bogotá
+2023-02-22,Audífonos Bluetooth,Tecnología,6,85000,Pedro Castillo,Cali
+2023-02-26,Lavadora 8kg,Electrodomésticos,1,1100000,María López,Medellín
+2023-03-02,Televisor 55",Electrodomésticos,2,1450000,Carlos Ruiz,Bogotá
+2023-03-06,Mouse Inalámbrico,Tecnología,8,45000,Pedro Castillo,Cali
+2023-03-10,Silla Gamer,Muebles,3,380000,María López,Medellín
+2023-03-15,Celular Samsung A14,Tecnología,5,650000,Carlos Ruiz,Bogotá
+2023-03-19,Horno Eléctrico,Electrodomésticos,2,310000,Pedro Castillo,Cali
+2023-03-24,Teclado Mecánico,Tecnología,4,180000,María López,Medellín
+2023-03-28,Nevera 320L,Electrodomésticos,1,1800000,Carlos Ruiz,Bogotá
+2023-04-04,Celular iPhone 14,Tecnología,3,3200000,María López,Medellín
+2023-04-08,Audífonos Bluetooth,Tecnología,7,85000,Pedro Castillo,Cali
+2023-04-12,Escritorio Gamer,Muebles,2,620000,Carlos Ruiz,Bogotá
+2023-04-16,Microondas 28L,Electrodomésticos,3,340000,María López,Medellín
+2023-04-20,Monitor 27",Tecnología,2,780000,Pedro Castillo,Cali
+2023-04-25,Licuadora 800W,Electrodomésticos,4,165000,Carlos Ruiz,Bogotá
+2023-04-29,Celular Samsung A34,Tecnología,3,980000,María López,Medellín
+2023-05-03,Televisor 43",Electrodomésticos,3,890000,Pedro Castillo,Cali
+2023-05-08,Silla Ejecutiva,Muebles,2,290000,Carlos Ruiz,Bogotá
+2023-05-12,Celular Samsung A14,Tecnología,6,650000,María López,Medellín
+2023-05-17,Cafetera Express,Electrodomésticos,5,195000,Pedro Castillo,Cali
+2023-05-22,Teclado Mecánico,Tecnología,3,180000,Carlos Ruiz,Bogotá
+2023-05-26,Lavadora 10kg,Electrodomésticos,2,1350000,María López,Medellín
+2023-05-30,Audífonos Bluetooth,Tecnología,8,85000,Pedro Castillo,Cali
+2023-06-04,Celular iPhone 13,Tecnología,3,2800000,Carlos Ruiz,Bogotá
+2023-06-08,Nevera 280L,Electrodomésticos,2,1350000,María López,Medellín
+2023-06-13,Monitor 24",Tecnología,4,520000,Pedro Castillo,Cali
+2023-06-17,Escritorio Oficina,Muebles,3,450000,Carlos Ruiz,Bogotá
+2023-06-21,Microondas 20L,Electrodomésticos,2,280000,María López,Medellín
+2023-06-25,Celular Samsung A54,Tecnología,4,1250000,Pedro Castillo,Cali
+2023-06-29,Silla Gamer,Muebles,3,380000,Carlos Ruiz,Bogotá
+2023-07-03,Televisor 55",Electrodomésticos,2,1450000,María López,Medellín
+2023-07-08,Audífonos Bluetooth,Tecnología,9,85000,Pedro Castillo,Cali
+2023-07-12,Celular Samsung A14,Tecnología,7,650000,Carlos Ruiz,Bogotá
+2023-07-17,Horno Eléctrico,Electrodomésticos,3,310000,María López,Medellín
+2023-07-22,Teclado Mecánico,Tecnología,5,180000,Pedro Castillo,Cali
+2023-07-26,Monitor 27",Tecnología,3,780000,Carlos Ruiz,Bogotá
+2023-07-30,Lavadora 8kg,Electrodomésticos,1,1100000,María López,Medellín
+2023-08-04,Celular iPhone 14,Tecnología,4,3200000,Pedro Castillo,Cali
+2023-08-08,Escritorio Gamer,Muebles,2,620000,Carlos Ruiz,Bogotá
+2023-08-13,Nevera 320L,Electrodomésticos,2,1800000,María López,Medellín
+2023-08-17,Audífonos Bluetooth,Tecnología,10,85000,Pedro Castillo,Cali
+2023-08-22,Celular Samsung A34,Tecnología,4,980000,Carlos Ruiz,Bogotá
+2023-08-26,Microondas 28L,Electrodomésticos,3,340000,María López,Medellín
+2023-08-30,Silla Ejecutiva,Muebles,4,290000,Pedro Castillo,Cali
+2023-09-04,Televisor 43",Electrodomésticos,3,890000,Carlos Ruiz,Bogotá
+2023-09-09,Celular Samsung A14,Tecnología,8,650000,María López,Medellín
+2023-09-13,Cafetera Express,Electrodomésticos,6,195000,Pedro Castillo,Cali
+2023-09-18,Monitor 24",Tecnología,5,520000,Carlos Ruiz,Bogotá
+2023-09-22,Teclado Mecánico,Tecnología,4,180000,María López,Medellín
+2023-09-27,Celular iPhone 15,Tecnología,3,3800000,Pedro Castillo,Cali
+2023-10-02,Nevera 280L,Electrodomésticos,2,1350000,Carlos Ruiz,Bogotá
+2023-10-07,Silla Gamer,Muebles,5,380000,María López,Medellín
+2023-10-11,Audífonos Bluetooth,Tecnología,11,85000,Pedro Castillo,Cali
+2023-10-16,Lavadora 10kg,Electrodomésticos,2,1350000,Carlos Ruiz,Bogotá
+2023-10-20,Celular Samsung A54,Tecnología,5,1250000,María López,Medellín
+2023-10-25,Escritorio Oficina,Muebles,3,450000,Pedro Castillo,Cali
+2023-10-29,Televisor 55",Electrodomésticos,3,1450000,Carlos Ruiz,Bogotá
+2023-11-03,Celular iPhone 14,Tecnología,5,3200000,María López,Medellín
+2023-11-07,Microondas 20L,Electrodomésticos,4,280000,Pedro Castillo,Cali
+2023-11-12,Monitor 27",Tecnología,4,780000,Carlos Ruiz,Bogotá
+2023-11-16,Celular Samsung A14,Tecnología,9,650000,María López,Medellín
+2023-11-21,Horno Eléctrico,Electrodomésticos,4,310000,Pedro Castillo,Cali
+2023-11-25,Audífonos Bluetooth,Tecnología,12,85000,Carlos Ruiz,Bogotá
+2023-11-29,Teclado Mecánico,Tecnología,6,180000,María López,Medellín
+2023-12-03,Nevera 320L,Electrodomésticos,3,1800000,Pedro Castillo,Cali
+2023-12-07,Celular iPhone 15,Tecnología,6,3800000,Carlos Ruiz,Bogotá
+2023-12-12,Silla Gamer,Muebles,6,380000,María López,Medellín
+2023-12-16,Televisor 43",Electrodomésticos,5,890000,Pedro Castillo,Cali
+2023-12-20,Celular Samsung A34,Tecnología,6,980000,Carlos Ruiz,Bogotá
+2023-12-24,Audífonos Bluetooth,Tecnología,15,85000,María López,Medellín
+2023-12-28,Lavadora 8kg,Electrodomésticos,3,1100000,Pedro Castillo,Cali
+2024-01-06,Celular Samsung A14,Tecnología,5,680000,Carlos Ruiz,Bogotá
+2024-01-10,Nevera 280L,Electrodomésticos,2,1420000,María López,Medellín
+2024-01-15,Audífonos Bluetooth,Tecnología,8,92000,Pedro Castillo,Cali
+2024-01-20,Televisor 55",Electrodomésticos,2,1520000,Carlos Ruiz,Bogotá
+2024-01-24,Celular iPhone 15,Tecnología,4,3900000,María López,Medellín
+2024-01-28,Teclado Mecánico,Tecnología,5,195000,Pedro Castillo,Cali
+2024-02-04,Monitor 27",Tecnología,3,820000,Carlos Ruiz,Bogotá
+2024-02-09,Silla Gamer,Muebles,4,400000,María López,Medellín
+2024-02-13,Cafetera Express,Electrodomésticos,5,210000,Pedro Castillo,Cali
+2024-02-18,Celular Samsung A54,Tecnología,6,1320000,Carlos Ruiz,Bogotá
+2024-02-22,Lavadora 10kg,Electrodomésticos,2,1420000,María López,Medellín
+2024-02-27,Audífonos Bluetooth,Tecnología,10,92000,Pedro Castillo,Cali
+2024-03-04,Celular iPhone 15,Tecnología,5,3900000,Carlos Ruiz,Bogotá
+2024-03-08,Escritorio Gamer,Muebles,3,650000,María López,Medellín
+2024-03-13,Microondas 28L,Electrodomésticos,4,360000,Pedro Castillo,Cali
+2024-03-17,Celular Samsung A14,Tecnología,7,680000,Carlos Ruiz,Bogotá
+2024-03-22,Nevera 320L,Electrodomésticos,2,1900000,María López,Medellín
+2024-03-26,Teclado Mecánico,Tecnología,6,195000,Pedro Castillo,Cali
+2024-04-02,Televisor 43",Electrodomésticos,4,950000,Carlos Ruiz,Bogotá
+2024-04-07,Audífonos Bluetooth,Tecnología,12,92000,María López,Medellín
+2024-04-11,Celular Samsung A34,Tecnología,5,1050000,Pedro Castillo,Cali
+2024-04-16,Monitor 24",Tecnología,5,550000,Carlos Ruiz,Bogotá
+2024-04-20,Silla Ejecutiva,Muebles,4,310000,María López,Medellín
+2024-04-25,Horno Eléctrico,Electrodomésticos,4,330000,Pedro Castillo,Cali
+2024-04-29,Celular iPhone 15,Tecnología,6,3900000,Carlos Ruiz,Bogotá
+2024-05-04,Lavadora 8kg,Electrodomésticos,3,1180000,María López,Medellín
+2024-05-09,Audífonos Bluetooth,Tecnología,13,92000,Pedro Castillo,Cali
+2024-05-13,Celular Samsung A14,Tecnología,8,680000,Carlos Ruiz,Bogotá
+2024-05-18,Escritorio Oficina,Muebles,4,480000,María López,Medellín
+2024-05-22,Microondas 20L,Electrodomésticos,5,295000,Pedro Castillo,Cali
+2024-05-27,Teclado Mecánico,Tecnología,7,195000,Carlos Ruiz,Bogotá
+2024-06-03,Nevera 280L,Electrodomésticos,3,1420000,María López,Medellín
+2024-06-07,Celular Samsung A54,Tecnología,7,1320000,Pedro Castillo,Cali
+2024-06-12,Televisor 55",Electrodomésticos,3,1520000,Carlos Ruiz,Bogotá
+2024-06-16,Audífonos Bluetooth,Tecnología,14,92000,María López,Medellín
+2024-06-21,Monitor 27",Tecnología,5,820000,Pedro Castillo,Cali
+2024-06-25,Silla Gamer,Muebles,5,400000,Carlos Ruiz,Bogotá
+2024-06-29,Celular iPhone 15,Tecnología,7,3900000,María López,Medellín
